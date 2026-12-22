@@ -1,13 +1,13 @@
 {% set name = "bluesky-tiled-plugins" %}
-{% set version = "2.0.16" %}
+{% set version = "2.0.17" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url:  https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/bluesky_tiled_plugins-{{ version }}.tar.gz
-  sha256: a6dbdcb76961e40d9b7ec3afe92df8e711beea0b2769527e690d3e79dfddd947
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/bluesky_tiled_plugins-{{ version }}.tar.gz
+  sha256: 8b2154da655923c4d59aed972b3f23734fc5c446c277cfc2874ef6501a3228df
 
 build:
   noarch: python
