@@ -28,7 +28,7 @@ requirements:
     - mongoquery
     - ndindex
     - numpy
-    - opentelemetry
+    - opentelemetry-api
     - pandas
     - pyarrow
     - pytz
